@@ -1,3 +1,5 @@
+
+
 # Mesh Orient - A library to fix triangle mesh orientation.
 
 Library API:
@@ -16,3 +18,4 @@ The usage of executable is
 MeshOrient INPUT.vtk
 ```
 
+The oriented mesh is written to `INPUT.o.vtk`.
